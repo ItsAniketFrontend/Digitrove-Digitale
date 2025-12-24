@@ -1,0 +1,116 @@
+.box-1{
+    height: 200px;
+    width: 200px;
+    background: linear-gradient(135deg, #f9fafb, #eef2f7);
+    margin-bottom: 20px;
+}
+
+.box-2{
+    height: 200px;
+    width: 200px;
+    background: linear-gradient(135deg, #ffffff, #e8efff);
+    margin-bottom: 20px;
+}
+
+.box-3{
+    height: 200px;
+    width: 200px;
+    background: linear-gradient(135deg, #f5f7fa, #e4e9f0);
+    margin-bottom: 20px;
+}
+
+.box-4{
+    height: 200px;
+    width: 200px;
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    margin-bottom: 20px;
+}
+
+.box-5{
+    background: linear-gradient(135deg, #0ea5e9, #38bdf8);
+    margin-bottom: 20px;
+    height: 200px;
+    width: 200px;
+}
+
+.box-6{
+  background: linear-gradient(135deg, #020617, #0f172a);
+
+    margin-bottom: 20px;
+    height: 200px;
+    width: 200px;
+}
+
+.box-7{
+ background: linear-gradient(135deg, #0f172a, #1e293b);
+
+    margin-bottom: 20px;
+    height: 200px;
+    width: 200px;
+}
+
+.box-8{
+background: linear-gradient(135deg, #111827, #1f2937);
+
+    margin-bottom: 20px;
+    height: 200px;
+    width: 200px;
+}
+
+.box-9{
+   background: linear-gradient(135deg, #3b82f6, #06b6d4);
+
+    margin-bottom: 20px;
+    height: 200px;
+    width: 200px;
+}
+
+.box-10{
+ background: linear-gradient(135deg, #6366f1, #ec4899);
+    margin-bottom: 20px;
+    height: 200px;
+    width: 200px;   
+}
+
+.style-1{
+   background: linear-gradient(135deg, #8b5cf6, #ec4899);
+    margin-bottom: 20px;
+    height: 200px;
+    width: 200px;
+}
+
+.style-2{
+    background: linear-gradient(135deg, #8b5cf6, #ec4899);
+    margin-bottom: 20px;
+    width: 200px;
+    height: 200px;
+}
+
+/* .box-11{
+    background: linear-gradient(135deg, #0ea5e9, #38bdf8);
+    margin-bottom: 20px;
+    height: 200px;
+    width: 200px;
+} */
+
+.style-3{
+    background: linear-gradient(135deg, #f5faff, #ecfeff);
+    margin-bottom: 20px;
+    width: 200px;
+    height: 200px;
+}
+
+.style-4{
+    background: linear-gradient(135deg, #2563eb, #06b6d4);
+    margin-bottom: 20px;
+    width: 200px;
+    height: 200px;
+}
+
+.style-5{
+    background: linear-gradient(135deg, #a855f7, #ec4899);
+box-shadow: 0 10px 25px rgba(168, 85, 247, 0.35);
+margin-bottom: 20px;
+width: 200px;
+height: 200px;
+}
